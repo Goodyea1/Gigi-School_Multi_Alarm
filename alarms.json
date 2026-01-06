@@ -1,0 +1,12 @@
+--- data/alarms.json ---
+[
+  {
+    "id": "example-1",
+    "time": "07:30",
+    "audio": "",
+    "duration": 0,
+    "announcement": "Good morning! Time to wake up.",
+    "repeat": 1,
+    "enabled": true
+  }
+]

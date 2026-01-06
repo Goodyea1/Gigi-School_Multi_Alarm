@@ -1,0 +1,68 @@
+What each file will do
+==main.py==
+
+Starts the app.
+
+==ui/main_window.py==
+
+The main GUI:
+
+Shows alarms
+
+Add / Remove
+
+Enable / Disable
+
+Start on boot option
+
+==ui/add_alarm_dialog.py==
+
+Popup window to create or edit alarms:
+
+Time picker
+
+Audio selector
+
+Announcement text
+
+Duration
+
+Repeat count
+
+Days (Mon–Fri)
+
+==core/storage.py==
+
+Handles saving & loading alarms from alarms.json.
+
+==core/alarm_manager.py==
+
+Stores alarm objects and passes them to the scheduler.
+
+==core/alarm_scheduler.py==
+
+Background thread:
+
+Checks times
+
+Triggers alarms
+
+==core/audio_player.py==
+
+Uses pygame to:
+
+Play sound
+
+Stop after X seconds
+
+==core/tts_engine.py==
+
+Uses pyttsx3:
+
+Speak announcement
+
+Repeat N times
+
+data/alarms.json
+
+Saved alarm data.
